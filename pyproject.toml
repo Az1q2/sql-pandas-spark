@@ -1,0 +1,11 @@
+[project]
+name = "sql-pandas-spark"
+version = "0.1.0"
+description = "SQL, Pandas, and PySpark problem solutions with notes"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "pyspark==3.5.10",
+]
